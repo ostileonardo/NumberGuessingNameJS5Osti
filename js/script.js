@@ -27,7 +27,7 @@ function check(){
         sug.innerHTML = "Il numero è piu piccolo";
     }else{
         document.getElementById("outcome").innerHTML = "Hai vinto!";
-        document.getElementById("endScreen").style.backgroundImage = "url('../assets/Screenshot 2025-07-10 000816.png')";
+        document.getElementById("endScreen").style.backgroundImage = "url('../assets/Alfredo.png')";
         document.getElementById("audio").src = "./assets/claps-with-cheers-audience.mp3";
         showEndScreen();
         return;
