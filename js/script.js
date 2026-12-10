@@ -16,7 +16,7 @@ function start(){
 
 function check(){
     let number = document.getElementById("guess").value;
-    if(number == null) return;
+    if(number === "") return;
     insertedNumbers.push(number);
     document.getElementById("remainingGuesses").innerHTML = 7 - insertedNumbers.length;
     document.getElementById("guessedNumbers").innerHTML = insertedNumbers;
@@ -27,7 +27,7 @@ function check(){
         sug.innerHTML = "Il numero è piu piccolo";
     }else{
         document.getElementById("outcome").innerHTML = "Hai vinto!";
-        document.getElementById("endScreen").style.backgroundImage = "url('../assets/Alfredo.png')";
+        document.getElementById("endScreen").style.backgroundImage = "url('./assets/Alfredo.png')";
         document.getElementById("audio").src = "./assets/claps-with-cheers-audience.mp3";
         showEndScreen();
         return;
