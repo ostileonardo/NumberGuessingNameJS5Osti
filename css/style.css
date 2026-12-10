@@ -1,0 +1,119 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+
+.txt-s{
+    font-size: 2rem;
+}
+
+.txt-m{
+    font-size: 3rem;
+}
+
+
+.bi{
+    user-select: none;
+}
+
+#endScreen{
+    background-image: url("../assets/cat.jpg");
+    display: none;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100vw;
+    background-position: center;
+}
+
+#outcome{
+    font-size: 10rem;
+    margin: 0;
+    text-align: center;
+    color: white;
+}
+
+.playAgain{
+    display: block;
+    margin: 70vh auto 0 auto;
+    font-size: 6rem;
+    transition: rotate 1s;
+}
+
+.playAgain:hover{
+    rotate: 720deg;
+    transition: 1s
+}
+
+#game{
+    display: none;
+}
+
+button{
+    border-radius: 2rem;
+    border: .2rem solid darkseagreen;
+    transition: .3s;
+    cursor: pointer;
+}
+
+button:hover{
+    transform: scale(1.05);
+    transition: .2s;
+}
+
+button:active{
+    transform: scale(0.95);
+    transition: .3s;
+    background-color: darkseagreen;
+    border-color: whitesmoke;
+    color: whitesmoke;
+}
+
+#guess{
+    border: .2rem solid darkseagreen;
+    border-radius: 2rem;
+    text-align: center;
+    width: 10vw;
+}
+
+.boh{
+    display: flex;
+    justify-content: space-around;
+    width: 26vw;
+    margin: 0 auto;
+}
+
+form{
+    width: 0;
+    height: 0;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: darkseagreen;
+    padding: 5vh 0;
+    margin: 0;
+}
+
+.container{
+    padding-bottom: 3vh;
+    width: 80vw;
+    margin: 0 auto 5vh auto;
+    text-align: center;
+    padding: 3vh 0;
+    border-radius: 2rem;
+    box-shadow: .1rem .1rem 1rem black;
+    background-color: whitesmoke;
+}
+
+
+#instr{
+    margin-top: 0;
+}
+
+.d-none{
+    display: none;
+}
+
+.flexbox{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}

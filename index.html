@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>NUMBER GUESSING GAME</title>
+</head>
+
+<body>
+
+    <div id="endScreen">
+        <p id="outcome"></p>
+        <audio id="audio" src="./assets/AAAAAAAAAAAAAAAAAAAAAAAAAH.mp3"></audio>
+        <button class="playAgain" onclick="location.reload()">Rigioca</button>
+    </div>
+
+    <div class="container">
+        <h1 class="txt-m" style="margin-top: 0;">NUMBER GUESSING GAME</h1>
+        <p class="txt-s"><i id="arrow" onclick="showInstr()" class="bi bi-arrow-right-circle"></i>ISTRUZIONI</p>
+        <p id="instr" class="d-none">Il computer genera un numero casuale compreso tra 0 e 100. Tu dovrai indovinarlo.
+            Hai a disposizione 7 tentativi.</p>
+        <button onclick="start()" class="txt-s">GIOCA</button>
+    </div>
+
+    <div class="container" id="game" style="height: 30vh;">
+        
+        
+        <div class="boh">
+            <form>
+                <input id="guess" class="txt-s" type="number" placeholder="Numero">
+            </form>
+            <button class="txt-s" onclick="check()">Check</button>
+        </div>
+
+        <div class="flexbox">
+            <div>
+                <p class="txt-s">Tentativi rimasti</p>
+                <i class="txt-s bi bi-joystick"></i>
+                <p id="remainingGuesses" class="txt-s"></p>
+            </div>
+            <div>
+                <p class="txt-s">Suggerimenti</p>
+                <i class="txt-s bi bi-info-square"></i>
+                <p id="suggestion" class="txt-s"></p>
+            </div>
+            <div>
+                <p class="txt-s">Numeri inseriti</p>
+                <i class="txt-s bi bi-pencil-square"></i>
+                <p class="txt-s" id="guessedNumbers"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
